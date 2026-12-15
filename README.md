@@ -1,3 +1,5 @@
+`Release` でアップデートを確認
+
 # Create: SkyLink
 
 **Create: SkyLink** is a Minecraft 1.21.1 (NeoForge / Create 6.0+) addon designed for sky-island worlds, bringing weather- and altitude-reactive kinetic power generation, aerial mechanics, and the upcoming **KIP-OS** network & railway automation system.
